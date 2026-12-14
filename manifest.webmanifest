@@ -1,5 +1,5 @@
 {
-  "id": "/blog/",
+  "id": "/Blog-Avel-Lumiere/",
   "name": "Le Blog — Avel & Lumière",
   "short_name": "Le Blog",
   "description": "Méditations, bien-être, livres, ateliers, talents et partages.",
@@ -10,5 +10,12 @@
   "orientation": "portrait",
   "background_color": "#fbf7f1",
   "theme_color": "#fbf7f1",
-  "icons": [{ "src": "icons/blog-avel-lumiere.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    {
+      "src": "icons/blog-avel-lumiere.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
