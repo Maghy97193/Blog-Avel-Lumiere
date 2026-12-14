@@ -50,9 +50,64 @@
     "galates2:20": "La croix et la grâce",
     "matthieu22:37,39": "L’amour",
     "1corinthiens12:4": "Servir avec ses dons",
-    "hebreux1:14": "Servir avec ses dons"
+    "hebreux1:14": "Servir avec ses dons",
+    "jean3:16": "L’amour",
+    "romains5:8": "La croix et la grâce",
+    "ephesiens2:8": "La croix et la grâce"
   },
   "articles": [
+    {
+      "id": "2026-12-06-blog",
+      "date": "2026-12-06",
+      "serie": "blog",
+      "title": "La croix, preuve de l’amour de Dieu",
+      "ref": "Romains 5:8",
+      "version": "Segond 21",
+      "verse": "Mais voici comment Dieu prouve son amour envers nous : alors que nous étions encore des pécheurs, Christ est mort pour nous.",
+      "meditation": "Dieu n’a pas attendu que nous soyons parfaits pour nous aimer. Alors que nous étions encore pécheurs, Christ est mort pour nous. La croix révèle un amour qui prend l’initiative, qui rejoint l’être humain dans sa fragilité et lui ouvre un chemin de pardon et d’espérance. Nous pouvons venir à Jésus tels que nous sommes, recevoir sa grâce et apprendre à regarder les autres avec la même compassion. Aujourd’hui, laissons cette preuve d’amour renouveler notre confiance et notre manière d’aimer.",
+      "thought": "La croix demeure la preuve que l’amour de Dieu nous rejoint avant même que nous sachions revenir vers lui.",
+      "prayer": "Père, merci pour l’amour que tu as manifesté en Jésus-Christ. Merci parce que Christ est mort pour nous alors que nous étions encore pécheurs. Aide-moi à recevoir ton pardon, à vivre dans la reconnaissance et à accueillir, relever et encourager ceux que tu places sur mon chemin. Au nom de Jésus. Amen.",
+      "theme": "La croix et la grâce"
+    },
+    {
+      "id": "2026-12-05-blog",
+      "date": "2026-12-05",
+      "serie": "blog",
+      "title": "Ce jour est un cadeau de Dieu : apprenons à le recevoir",
+      "ref": "Psaume 118:24",
+      "version": "LSG 1910",
+      "verse": "C'est ici la journée que l'Éternel a faite : qu'elle soit pour nous un sujet d'allégresse et de joie !",
+      "meditation": "Ce samedi, Dieu nous invite à recevoir cette journée comme un cadeau. Le sabbat nous rappelle que nous pouvons nous arrêter, déposer nos préoccupations et retrouver le repos auprès de notre Créateur. Il ne s'agit pas de faire comme si les difficultés n'existaient pas, mais de choisir de tourner notre regard vers Celui qui nous accompagne. Prenons le temps de respirer, de méditer sa Parole et de reconnaître ses bontés. Le repos que Dieu nous offre n'est pas seulement une pause dans nos activités : c'est une invitation à renouveler notre relation avec lui. Aujourd'hui, laissons Jésus renouveler notre paix et notre joie.",
+      "thought": "Ne laisse pas les préoccupations de demain te priver de la joie que Dieu veut t'offrir aujourd'hui.",
+      "prayer": "Seigneur, merci pour cette journée que tu as faite. Nous te confions celles et ceux qui se sentent seuls, fatigués ou éprouvés. Apprends-nous à recevoir ton repos, à reconnaître tes bontés et à devenir une source d'encouragement pour notre prochain. Que ta présence renouvelle notre joie. Au nom de Jésus. Amen.",
+      "theme": "Le repos de Dieu"
+    },
+    {
+      "id": "2026-12-04-blog",
+      "date": "2026-12-04",
+      "serie": "blog",
+      "title": "Sauvé par grâce",
+      "ref": "Éphésiens 2:8",
+      "version": "LSG 1910",
+      "verse": "Car c’est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c’est le don de Dieu.",
+      "meditation": "Nous essayons souvent de prouver notre valeur : au travail, en famille, et parfois même devant Dieu. Nous pensons qu’il faudrait en faire davantage pour être acceptés, prier mieux, être plus fidèles. Mais l’apôtre Paul nous rappelle une vérité libératrice : le salut n’est pas une récompense, c’est un cadeau. Il ne vient pas de nous, de nos efforts ou de nos mérites. Il vient de la grâce de Dieu, manifestée en Jésus-Christ, qui a tout accompli à la croix. Notre part est de le recevoir par la foi, avec confiance, les mains ouvertes. Les bonnes œuvres viendront ensuite, comme le fruit de cette grâce reçue, et non comme le prix à payer pour l’obtenir. Aujourd’hui, approchons-nous de Jésus tels que nous sommes : en lui, nous sommes aimés et sauvés.",
+      "thought": "Mon salut est un don : je le reçois en Jésus.",
+      "prayer": "Seigneur, merci pour ta grâce que je ne peux pas mériter. Je reçois ton salut comme un cadeau. Garde mon cœur attaché à Jésus. Amen.",
+      "theme": "La croix et la grâce"
+    },
+    {
+      "id": "2026-12-03-blog",
+      "date": "2026-12-03",
+      "serie": "blog",
+      "title": "Les bontés de Dieu se renouvellent chaque matin",
+      "ref": "Lamentations 3:22-23",
+      "version": "LSG 1910",
+      "verse": "Les bontés de l’Éternel ne sont pas épuisées, ses compassions ne sont pas à leur terme ; elles se renouvellent chaque matin. Oh ! que ta fidélité est grande !",
+      "meditation": "Les difficultés de la veille ne doivent pas déterminer la journée d’aujourd’hui. Les bontés de Dieu ne s’épuisent pas et sa compassion se renouvelle chaque matin. Même lorsque nous portons encore des inquiétudes, des regrets ou des déceptions, le Seigneur nous offre une grâce nouvelle. Nous pouvons déposer nos fardeaux devant lui, accueillir sa paix et avancer avec confiance. Sa fidélité ne dépend pas de nos circonstances : elle demeure, jour après jour.",
+      "thought": "Ne laisse pas les inquiétudes d'hier assombrir le matin d'aujourd'hui. Les bontés de Dieu se renouvellent : accueille sa grâce et avance avec confiance.",
+      "prayer": "Seigneur, merci pour ta fidélité et pour tes bontés qui se renouvellent chaque matin. Aide-moi à ne pas rester prisonnier des inquiétudes, des regrets ou des déceptions d’hier. Apprends-moi à déposer mes fardeaux auprès de toi, à accueillir ta grâce et à renouveler ma confiance. Fortifie ma foi et guide mes pas aujourd’hui. Au nom de Jésus-Christ. Amen.",
+      "theme": "Ses bontés chaque matin : la reconnaissance"
+    },
     {
       "id": "2026-12-02-course",
       "date": "2026-12-02",
