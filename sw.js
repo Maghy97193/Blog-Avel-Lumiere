@@ -1,5 +1,5 @@
 // Le Blog — service worker autonome, limité à /blog/.
-const CACHE = "avel-blog-v2";
+const CACHE = "avel-blog-standalone-v3";
 const CORE_FILES = ["./", "./index.html", "./manifest.webmanifest"];
 const OPTIONAL_FILES = [
   "./icons/blog-avel-lumiere.svg",
@@ -36,7 +36,7 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
-  if (!url.pathname.startsWith("/blog/")) return;
+  if (!url.pathname.startsWith("/Blog-Avel-Lumiere/")) return;
 
   event.respondWith((async () => {
     try {
